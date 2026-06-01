@@ -13,7 +13,7 @@ body {
   position: sticky;
   top: 0;
   z-index: 100;
-  background: white;
+  background-color:navy ;
   padding: 16px 30px;
   display: flex;
   justify-content: space-between;
@@ -22,7 +22,7 @@ body {
 }
 
 .navbar h1 {
-  color: #2563eb;
+  color: white;
 }
 
 .navbar input {
@@ -50,7 +50,7 @@ body {
 .employee-form button {
   border: none;
   border-radius: 10px;
-  background: #2563eb;
+  background: navy;
   color: white;
   padding: 12px;
   cursor: pointer;
@@ -86,7 +86,7 @@ body {
   height: 90px;
   margin: 0 auto 15px;
   border-radius: 50%;
-  background: #2563eb;
+  background: navy;
   color: white;
   font-size: 28px;
   font-weight: 700;
@@ -106,14 +106,14 @@ body {
 
 .card span {
   display: block;
-  color: #2563eb;
+  color: navy;
   font-weight: 600;
   margin-bottom: 15px;
 }
 
 .email-btn {
   text-decoration: none;
-  background: #2563eb;
+  background: navy;
   color: white;
   padding: 10px 18px;
   border-radius: 8px;
